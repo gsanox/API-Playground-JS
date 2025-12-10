@@ -4,6 +4,12 @@ Esta es una API RESTful creada con Node.js y Express. Sirve como backend de prá
 
 La base de datos utilizada es SQLite, que guarda todo en un archivo `api.db` en la raíz del proyecto.
 
+## Ayúdame con tu donación
+
+Ayúdame a crear más contenido gratuito con tu aportación, tu eliges la cantidad a donar.
+
+[ <img src="img/paypal.svg" width="80px"> ](https://www.paypal.com/ncp/payment/BUYBC54T47M7L)
+
 ## 🚀 Puesta en Marcha
 
 Sigue estos pasos para levantar el servidor en tu máquina local.
