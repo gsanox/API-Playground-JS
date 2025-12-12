@@ -20,6 +20,10 @@ app.get('/', (req, res) => {
 const apiRoutes = require('./routes');
 app.use('/api', apiRoutes);
 
+// Documentación de la API con Swagger
+const swaggerDocs = require('./api/api-docs.js');
+app.use('/api-docs', swaggerDocs);
+
 // Middleware para manejar rutas no encontradas (404)
 app.use((req, res, next) => {
     res.status(404).json({ message: 'Ruta no encontrada.' });

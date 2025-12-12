@@ -52,6 +52,17 @@ Para producción, puedes usar `npm start`.
 
 **URL Base:** `http://localhost:3000/api`
 
+### 📜 Swagger (Documentación Interactiva)
+
+Además de la documentación estática, la API cuenta con una interfaz interactiva generada con Swagger UI que permite visualizar y probar todos los endpoints en tiempo real.
+
+- **URL de Swagger:** [http://localhost:3000/api-docs](http://localhost:3000/api-docs)
+
+Desde esta interfaz podrás:
+- Ver todos los endpoints disponibles, junto con sus parámetros, cuerpos de solicitud y respuestas de ejemplo.
+- Probar los endpoints directamente desde el navegador.
+- Para las rutas protegidas, haz clic en el botón **"Authorize"** en la esquina superior derecha e introduce tu token JWT en el formato `Bearer <token>` para autenticar tus solicitudes.
+
 ### 🔑 Autenticación (Auth)
 
 Las rutas que requieren autenticación deben incluir el token JWT en la cabecera `Authorization` con el formato `Bearer <token>`.
