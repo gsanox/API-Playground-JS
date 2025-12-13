@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="img/logo_dth.png" width=20% height=20%>
+</p>
+
 # API de Práctica para Estudiantes de DAW
 
 Esta es una API RESTful creada con Node.js y Express. Sirve como backend de práctica para que los estudiantes de Desarrollo de Aplicaciones Web (DAW) puedan consumir una API real, gestionar la autenticación y realizar operaciones CRUD.
@@ -52,6 +56,12 @@ Para producción, puedes usar `npm start`.
 
 **URL Base:** `http://localhost:3000/api`
 
+### 💿 Esquema de la base de datos
+
+Esquema de la base de datos
+
+![esquema base de datos](img/api.db.png "Esquema BBDD")
+
 ### 📜 Swagger (Documentación Interactiva)
 
 Además de la documentación estática, la API cuenta con una interfaz interactiva generada con Swagger UI que permite visualizar y probar todos los endpoints en tiempo real.
@@ -62,6 +72,8 @@ Desde esta interfaz podrás:
 - Ver todos los endpoints disponibles, junto con sus parámetros, cuerpos de solicitud y respuestas de ejemplo.
 - Probar los endpoints directamente desde el navegador.
 - Para las rutas protegidas, haz clic en el botón **"Authorize"** en la esquina superior derecha e introduce tu token JWT en el formato `Bearer <token>` para autenticar tus solicitudes.
+
+![Swagger](img/swagger.png "Swagger")
 
 ### 🔑 Autenticación (Auth)
 
